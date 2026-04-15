@@ -175,9 +175,9 @@ def render_results(results: Dict[str, List[str]]) -> None:
 
 
 def main() -> None:
-    st.set_page_config(page_title="QualiCount", layout="centered")
+    st.set_page_config(page_title="Quik", layout="centered")
 
-    st.title("QualiCount")
+    st.title("Quik")
     st.write("Upload one or more CSV files and calculate the designated counts.")
 
     st.markdown(
@@ -231,7 +231,7 @@ def main() -> None:
             st.download_button(
                 label="Download results as TXT",
                 data=download_text,
-                file_name="qualicount_results.txt",
+                file_name="Quik_results.txt",
                 mime="text/plain",
             )
 
